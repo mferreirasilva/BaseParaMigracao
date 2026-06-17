@@ -1,0 +1,976 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E5783496-C501-4A4C-A1D0-7AF8A8024C1C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>F_Aplicacao</RootNamespace>
+    <AssemblyName>F_Aplicacao</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Forms\Rpt\Icone.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Data.AdoDotNetInterop, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DocumentFormat.OpenXml, Version=3.0.2.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.3.0.2\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.0.2.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.Framework.3.0.2\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.1.0\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="FontAwesome.Sharp, Version=6.3.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>..\packages\FontAwesome.Sharp.6.3.0\lib\net48\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="RestSharp, Version=110.2.0.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.110.2.0\lib\net471\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.CodeDom, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.CodeDom.8.0.0\lib\net462\System.CodeDom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.8.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=8.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.8.0.3\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\Criptografia.cs" />
+    <Compile Include="Classes\DBContext.cs" />
+    <Compile Include="Classes\MFButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\MFCheckBoxRounded.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\MFMessageBox.cs" />
+    <Compile Include="Classes\MFDropdownMenu.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\MenuColorTable.cs" />
+    <Compile Include="Classes\MenuRenderer.cs" />
+    <Compile Include="Classes\ThemeColor.cs" />
+    <Compile Include="Forms\A_Forms Personalizados\barraTarefas.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\A_Forms Personalizados\barraTarefas.Designer.cs">
+      <DependentUpon>barraTarefas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\A_Forms Personalizados\frmMFCustonMsg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\A_Forms Personalizados\frmMFCustonMsg.Designer.cs">
+      <DependentUpon>frmMFCustonMsg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\A_Forms Personalizados\MFTextBoxRounded .cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\A_Forms Personalizados\MFTextBoxRounded .Designer.cs">
+      <DependentUpon>MFTextBoxRounded .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmConsultaValoresTipoDesp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmConsultaValoresTipoDesp.Designer.cs">
+      <DependentUpon>frmConsultaValoresTipoDesp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarCategoriaProduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarCategoriaProduto.Designer.cs">
+      <DependentUpon>frmSelecionarCategoriaProduto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarEmpresa.Designer.cs">
+      <DependentUpon>frmSelecionarEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\FrmMensagem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\FrmMensagem.Designer.cs">
+      <DependentUpon>FrmMensagem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmPainelMeta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmPainelMeta.Designer.cs">
+      <DependentUpon>frmPainelMeta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarCorretora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarCorretora.Designer.cs">
+      <DependentUpon>frmSelecionarCorretora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarProduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarProduto.Designer.cs">
+      <DependentUpon>frmSelecionarProduto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarProdutoInv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarProdutoInv.Designer.cs">
+      <DependentUpon>frmSelecionarProdutoInv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarLancamentoInvestimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarLancamentoInvestimento.Designer.cs">
+      <DependentUpon>frmSelecionarLancamentoInvestimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarObjInv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarObjInv.Designer.cs">
+      <DependentUpon>frmSelecionarObjInv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarTipoDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarTipoDespesa.Designer.cs">
+      <DependentUpon>frmSelecionarTipoDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarTipoInvestimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarTipoInvestimento.Designer.cs">
+      <DependentUpon>frmSelecionarTipoInvestimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarTipoRecebimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarTipoRecebimento.Designer.cs">
+      <DependentUpon>frmSelecionarTipoRecebimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarUnidadeMedida.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarUnidadeMedida.Designer.cs">
+      <DependentUpon>frmSelecionarUnidadeMedida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\CustomTextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\CustomTextBox.Designer.cs">
+      <DependentUpon>CustomTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroTipoRend.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroTipoRend.Designer.cs">
+      <DependentUpon>frmCadastroTipoRend.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmEmpty.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmEmpty.Designer.cs">
+      <DependentUpon>frmEmpty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoRetiradaParcial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoRetiradaParcial.Designer.cs">
+      <DependentUpon>frmLancamentoRetiradaParcial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenuFlow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenuFlow.Designer.cs">
+      <DependentUpon>frmMenuFlow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroCorretora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroCorretora.Designer.cs">
+      <DependentUpon>frmCadastroCorretora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroEmpresa.Designer.cs">
+      <DependentUpon>frmCadastroEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroProdutoInv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroProdutoInv.Designer.cs">
+      <DependentUpon>frmCadastroProdutoInv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\FrmCadastroObjetivoInv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\FrmCadastroObjetivoInv.Designer.cs">
+      <DependentUpon>FrmCadastroObjetivoInv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroTipoDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroTipoDespesa.Designer.cs">
+      <DependentUpon>frmCadastroTipoDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroTipoInv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroTipoInv.Designer.cs">
+      <DependentUpon>frmCadastroTipoInv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCliente.Designer.cs">
+      <DependentUpon>frmCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoInvAporte.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoInvAporte.Designer.cs">
+      <DependentUpon>frmLancamentoInvAporte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoInvestimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoInvestimento.Designer.cs">
+      <DependentUpon>frmLancamentoInvestimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMainMenu.Designer.cs">
+      <DependentUpon>frmMainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenuExp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenuExp.Designer.cs">
+      <DependentUpon>frmMenuExp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenuPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenuPrincipal.Designer.cs">
+      <DependentUpon>frmMenuPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMovInvestimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMovInvestimento.Designer.cs">
+      <DependentUpon>frmMovInvestimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmNewMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmNewMenu.Designer.cs">
+      <DependentUpon>frmNewMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmProduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmProduto.Designer.cs">
+      <DependentUpon>frmProduto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmTipoRecebimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmTipoRecebimento.Designer.cs">
+      <DependentUpon>frmTipoRecebimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmTrocarEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmTrocarEmpresa.Designer.cs">
+      <DependentUpon>frmTrocarEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmUnidadeMedida.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmUnidadeMedida.Designer.cs">
+      <DependentUpon>frmUnidadeMedida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmVendas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmVendas.Designer.cs">
+      <DependentUpon>frmVendas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Rpt\relComprador.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>relComprador.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\AcaoNaTela.cs" />
+    <Compile Include="Classes\FormataGridView.cs" />
+    <Compile Include="Classes\RemoveAcentuacao.cs" />
+    <Compile Include="Classes\FormataMoeda.cs" />
+    <Compile Include="Classes\FormataTextMoney.cs" />
+    <Compile Include="Forms\Forms Exec\frmCadastroFormaPagto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroFormaPagto.Designer.cs">
+      <DependentUpon>frmCadastroFormaPagto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarFormaPagto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarFormaPagto.Designer.cs">
+      <DependentUpon>frmSelecionarFormaPagto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroOrigemRendimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroOrigemRendimento.Designer.cs">
+      <DependentUpon>frmCadastroOrigemRendimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroCategoria.Designer.cs">
+      <DependentUpon>frmCadastroCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarCategoria.Designer.cs">
+      <DependentUpon>frmSelecionarCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmMenu.Designer.cs">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\Program.cs" />
+    <Compile Include="Forms\Forms Exec\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroUsuario.Designer.cs">
+      <DependentUpon>frmCadastroUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarUsuario.Designer.cs">
+      <DependentUpon>frmSelecionarUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroDespesa.Designer.cs">
+      <DependentUpon>frmCadastroDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarDespesa.Designer.cs">
+      <DependentUpon>frmSelecionarDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroComprador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmCadastroComprador.Designer.cs">
+      <DependentUpon>frmCadastroComprador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarComprador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarComprador.Designer.cs">
+      <DependentUpon>frmSelecionarComprador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoDespesa.Designer.cs">
+      <DependentUpon>frmLancamentoDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarLancamentoDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarLancamentoDespesa.Designer.cs">
+      <DependentUpon>frmSelecionarLancamentoDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmGridRecorrenciaDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmGridRecorrenciaDespesa.Designer.cs">
+      <DependentUpon>frmGridRecorrenciaDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmModeloCadastro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmModeloCadastro.Designer.cs">
+      <DependentUpon>frmModeloCadastro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmPainelLancamentoDespesa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmPainelLancamentoDespesa.Designer.cs">
+      <DependentUpon>frmPainelLancamentoDespesa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmPainelDespesasVenc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmPainelDespesasVenc.Designer.cs">
+      <DependentUpon>frmPainelDespesasVenc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoRendimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmLancamentoRendimento.Designer.cs">
+      <DependentUpon>frmLancamentoRendimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarLancamentoRendimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarLancamentoRendimento.Designer.cs">
+      <DependentUpon>frmSelecionarLancamentoRendimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarOrigemRendimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Consultas\frmSelecionarOrigemRendimento.Designer.cs">
+      <DependentUpon>frmSelecionarOrigemRendimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmConfiguracaoBD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Exec\frmConfiguracaoBD.Designer.cs">
+      <DependentUpon>frmConfiguracaoBD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Rel\frmImpComprador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Rel\frmImpComprador.Designer.cs">
+      <DependentUpon>frmImpComprador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Forms Rel\frmImpExtrato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Forms Rel\frmImpExtrato.Designer.cs">
+      <DependentUpon>frmImpExtrato.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\Configuration.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Classes\Variaveis.cs" />
+    <Compile Include="Classes\PropertyComparer.cs" />
+    <Compile Include="Classes\SortableBindingList.cs" />
+    <Compile Include="Forms\Rpt\relExtrato.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>relExtrato.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <EmbeddedResource Include="Forms\A_Forms Personalizados\barraTarefas.resx">
+      <DependentUpon>barraTarefas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\A_Forms Personalizados\frmMFCustonMsg.resx">
+      <DependentUpon>frmMFCustonMsg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\A_Forms Personalizados\MFTextBoxRounded .resx">
+      <DependentUpon>MFTextBoxRounded .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmConsultaValoresTipoDesp.resx">
+      <DependentUpon>frmConsultaValoresTipoDesp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\FrmMensagem.resx">
+      <DependentUpon>FrmMensagem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmPainelMeta.resx">
+      <DependentUpon>frmPainelMeta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarCategoriaProduto.resx">
+      <DependentUpon>frmSelecionarCategoriaProduto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarCorretora.resx">
+      <DependentUpon>frmSelecionarCorretora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarEmpresa.resx">
+      <DependentUpon>frmSelecionarEmpresa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarProduto.resx">
+      <DependentUpon>frmSelecionarProduto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarProdutoInv.resx">
+      <DependentUpon>frmSelecionarProdutoInv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarLancamentoInvestimento.resx">
+      <DependentUpon>frmSelecionarLancamentoInvestimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarObjInv.resx">
+      <DependentUpon>frmSelecionarObjInv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarTipoDespesa.resx">
+      <DependentUpon>frmSelecionarTipoDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarTipoInvestimento.resx">
+      <DependentUpon>frmSelecionarTipoInvestimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarTipoRecebimento.resx">
+      <DependentUpon>frmSelecionarTipoRecebimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarUnidadeMedida.resx">
+      <DependentUpon>frmSelecionarUnidadeMedida.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\CustomTextBox.resx">
+      <DependentUpon>CustomTextBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroTipoRend.resx">
+      <DependentUpon>frmCadastroTipoRend.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmLancamentoRetiradaParcial.resx">
+      <DependentUpon>frmLancamentoRetiradaParcial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmMenuFlow.resx">
+      <DependentUpon>frmMenuFlow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroCorretora.resx">
+      <DependentUpon>frmCadastroCorretora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroEmpresa.resx">
+      <DependentUpon>frmCadastroEmpresa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroProdutoInv.resx">
+      <DependentUpon>frmCadastroProdutoInv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\FrmCadastroObjetivoInv.resx">
+      <DependentUpon>FrmCadastroObjetivoInv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroTipoDespesa.resx">
+      <DependentUpon>frmCadastroTipoDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroTipoInv.resx">
+      <DependentUpon>frmCadastroTipoInv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCliente.resx">
+      <DependentUpon>frmCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmLancamentoInvAporte.resx">
+      <DependentUpon>frmLancamentoInvAporte.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmLancamentoInvestimento.resx">
+      <DependentUpon>frmLancamentoInvestimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmMainMenu.resx">
+      <DependentUpon>frmMainMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmMenuExp.resx">
+      <DependentUpon>frmMenuExp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmMenuPrincipal.resx">
+      <DependentUpon>frmMenuPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmMovInvestimento.resx">
+      <DependentUpon>frmMovInvestimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmNewMenu.resx">
+      <DependentUpon>frmNewMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmProduto.resx">
+      <DependentUpon>frmProduto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmTipoRecebimento.resx">
+      <DependentUpon>frmTipoRecebimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmTrocarEmpresa.resx">
+      <DependentUpon>frmTrocarEmpresa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmUnidadeMedida.resx">
+      <DependentUpon>frmUnidadeMedida.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmVendas.resx">
+      <DependentUpon>frmVendas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Rpt\relComprador.resx">
+      <DependentUpon>relComprador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Rpt\relComprador.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>relComprador.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroOrigemRendimento.resx">
+      <DependentUpon>frmCadastroOrigemRendimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroCategoria.resx">
+      <DependentUpon>frmCadastroCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroUsuario.resx">
+      <DependentUpon>frmCadastroUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarCategoria.resx">
+      <DependentUpon>frmSelecionarCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmMenu.resx">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarUsuario.resx">
+      <DependentUpon>frmSelecionarUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroDespesa.resx">
+      <DependentUpon>frmCadastroDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarDespesa.resx">
+      <DependentUpon>frmSelecionarDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroComprador.resx">
+      <DependentUpon>frmCadastroComprador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarComprador.resx">
+      <DependentUpon>frmSelecionarComprador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmCadastroFormaPagto.resx">
+      <DependentUpon>frmCadastroFormaPagto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarFormaPagto.resx">
+      <DependentUpon>frmSelecionarFormaPagto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmLancamentoDespesa.resx">
+      <DependentUpon>frmLancamentoDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarLancamentoDespesa.resx">
+      <DependentUpon>frmSelecionarLancamentoDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmGridRecorrenciaDespesa.resx">
+      <DependentUpon>frmGridRecorrenciaDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmModeloCadastro.resx">
+      <DependentUpon>frmModeloCadastro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmPainelLancamentoDespesa.resx">
+      <DependentUpon>frmPainelLancamentoDespesa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmPainelDespesasVenc.resx">
+      <DependentUpon>frmPainelDespesasVenc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmLancamentoRendimento.resx">
+      <DependentUpon>frmLancamentoRendimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarLancamentoRendimento.resx">
+      <DependentUpon>frmSelecionarLancamentoRendimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Consultas\frmSelecionarOrigemRendimento.resx">
+      <DependentUpon>frmSelecionarOrigemRendimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Exec\frmConfiguracaoBD.resx">
+      <DependentUpon>frmConfiguracaoBD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Rel\frmImpComprador.resx">
+      <DependentUpon>frmImpComprador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Forms Rel\frmImpExtrato.resx">
+      <DependentUpon>frmImpExtrato.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Forms\Rpt\rptCategoria.rdlc" />
+    <EmbeddedResource Include="Forms\Rpt\relExtrato.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>relExtrato.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Adicionar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cancelar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Salvar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Excluir.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pesquisar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Impressora.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Editar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\C_Acesso_a_Dados\C_Acesso_a_Dados.csproj">
+      <Project>{0161dc27-b3bf-4bb4-ac4b-7d028aa8746f}</Project>
+      <Name>C_Acesso_a_Dados</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\C_Modelo\C_Modelo.csproj">
+      <Project>{a42c69b3-c417-4020-8b11-a71c673911b5}</Project>
+      <Name>C_Modelo</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\C_Negocios\C_Negocios.csproj">
+      <Project>{c2d42441-77fd-413b-9df6-dd2c7d8310bb}</Project>
+      <Name>C_Negocios</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\C_Objeto_Transferencia\C_Objeto_Transferencia.csproj">
+      <Project>{5c0f5240-213c-43dc-b580-755d4d8fb742}</Project>
+      <Name>C_Objeto_Transferencia</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Novo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Alterar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exclusao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pesquisa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Imprimir.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sair.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PPesquisa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gravar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cancelado.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cadeado_login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Selecionar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Forms\Rpt\Icone.ico" />
+    <None Include="Resources\question.png" />
+    <None Include="Resources\information.png" />
+    <None Include="Resources\exclamation.png" />
+    <None Include="Resources\error.png" />
+    <None Include="Resources\chat.png" />
+    <None Include="Resources\Carrinho.png" />
+    <None Include="Resources\buy.png" />
+    <None Include="Resources\Campos.png" />
+    <None Include="Resources\iconeLogin.png" />
+    <None Include="Resources\Novo Login.png" />
+    <None Include="Resources\Excell.png" />
+    <None Include="Resources\Incluir.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Properties\DataSources\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este projeto faz referência a pacotes do NuGet que não estão presentes neste computador. Use a Restauração de Pacotes do NuGet para baixá-los.  Para obter mais informações, consulte http://go.microsoft.com/fwlink/?LinkID=322105. O arquivo ausente é {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

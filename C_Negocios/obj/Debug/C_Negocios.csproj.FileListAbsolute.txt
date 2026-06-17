@@ -1,0 +1,134 @@
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csprojResolveAssemblyReference.cache
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csprojResolveAssemblyReference.cache
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csprojAssemblyReference.cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CoreCompileInputs.cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CopyComplete
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll.config
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csprojAssemblyReference.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CoreCompileInputs.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CopyComplete
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csprojAssemblyReference.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CopyComplete
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\obj\Debug\C_Negocios.csprojAssemblyReference.cache
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CopyComplete
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\obj\Debug\C_Negocios.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csprojAssemblyReference.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CopyComplete
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.AssemblyReference.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.Up2Date
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Negocios.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.SqlServer.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Acesso_a_Dados.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Modelo.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\C_Objeto_Transferencia.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\bin\Debug\EntityFramework.SqlServer.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.AssemblyReference.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.CoreCompileInputs.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.csproj.Up2Date
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Negocios\obj\Debug\C_Negocios.pdb

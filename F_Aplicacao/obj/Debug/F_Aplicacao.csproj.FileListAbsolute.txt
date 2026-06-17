@@ -1,0 +1,685 @@
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojResolveAssemblyReference.cache
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarCategoria.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.Cache
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojResolveAssemblyReference.cache
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarCategoria.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.Cache
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\RdlCompile.cache
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\RdlCompile.compiled
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\Interop.CrystalActiveXReportViewerLib13.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarCategoria.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.Cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\Interop.CrystalActiveXReportViewerLib13.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\FlashControlV71.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\stdole.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojAssemblyReference.cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CopyComplete
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\ShockwaveFlashObjects.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\stdole.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojAssemblyReference.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarCategoria.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CopyComplete
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojAssemblyReference.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarCategoria.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\stdole.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CopyComplete
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\stdole.dll
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojAssemblyReference.cache
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarCategoria.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.cache
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CopyComplete
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Documents\Visual Studio 2019\Projetos\MF - Sistemas de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\stdole.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojAssemblyReference.cache
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarCategoria.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.cache
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CopyComplete
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csprojAssemblyReference.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.FrmSelecionarCategoria.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CopyComplete
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\ExcelNumberFormat.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Newtonsoft.Json.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\RestSharp.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Buffers.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.CodeDom.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Memory.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Json.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.ValueTuple.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\ExcelNumberFormat.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Newtonsoft.Json.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\RestSharp.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Buffers.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.CodeDom.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Memory.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Json.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.ValueTuple.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.AssemblyReference.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.A_Forms_Personalizados.barraTarefas.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.A_Forms_Personalizados.frmMFCustonMsg.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.A_Forms_Personalizados.MFTextBoxRounded.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmConsultaValoresTipoDesp.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmMensagem.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmPainelMeta.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarCategoriaProduto.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarCorretora.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarEmpresa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarProduto.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarProdutoInv.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarLancamentoInvestimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarObjInv.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarTipoDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarTipoInvestimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarTipoRecebimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarUnidadeMedida.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.CustomTextBox.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.Form1.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroTipoRend.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMenuFlow.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroCorretora.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroEmpresa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroProdutoInv.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.FrmCadastroObjetivoInv.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroTipoDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroTipoInv.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCliente.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmLancamentoInvAporte.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmLancamentoInvestimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMainMenu.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMenuExp.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMenuPrincipal.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMovInvestimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmNewMenu.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmProduto.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmTipoRecebimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmTrocarEmpresa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmUnidadeMedida.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmVendas.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.FrmSelecionarCategoria.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplica.65B2B89F.Up2Date
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.exe
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\F_Aplicacao.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.SqlServer.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\ExcelNumberFormat.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\FontAwesome.Sharp.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Newtonsoft.Json.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\RestSharp.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Buffers.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.CodeDom.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Memory.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Numerics.Vectors.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Encodings.Web.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Json.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.ValueTuple.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Acesso_a_Dados.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Modelo.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Negocios.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\C_Objeto_Transferencia.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\EntityFramework.SqlServer.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\ExcelNumberFormat.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\Newtonsoft.Json.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\RestSharp.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Buffers.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.CodeDom.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Memory.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Numerics.Vectors.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Encodings.Web.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Text.Json.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\bin\Debug\System.ValueTuple.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.AssemblyReference.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.ResolveComReference.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.A_Forms_Personalizados.barraTarefas.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.A_Forms_Personalizados.frmMFCustonMsg.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.A_Forms_Personalizados.MFTextBoxRounded.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmConsultaValoresTipoDesp.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmMensagem.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmPainelMeta.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarCategoriaProduto.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarCorretora.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarEmpresa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarProduto.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarProdutoInv.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarLancamentoInvestimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarObjInv.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarTipoDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarTipoInvestimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarTipoRecebimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Consultas.frmSelecionarUnidadeMedida.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.CustomTextBox.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.Form1.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroTipoRend.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMenuFlow.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroCorretora.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroEmpresa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroProdutoInv.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.FrmCadastroObjetivoInv.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroTipoDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCadastroTipoInv.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmCliente.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmLancamentoInvAporte.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmLancamentoInvestimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMainMenu.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMenuExp.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMenuPrincipal.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmMovInvestimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmNewMenu.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmProduto.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmTipoRecebimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmTrocarEmpresa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmUnidadeMedida.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmVendas.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.relComprador.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroOrigemRendimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCategoriaCadastrar.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroUsuario.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.FrmSelecionarCategoria.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmMenu.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLogin.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarUsuario.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastrarDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroComprador.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarComprador.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmCadastroFormaPagto.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarFormaPagto.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmGridRecorrenciaDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmModeloCadastro.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelLancamentoDespesa.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmPainelDespesasVenc.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmLancamentoRendimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarLancamentoRendimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmSelecionarOrigemRendimento.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmConfiguracaoBD.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpComprador.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.frmImpExtrato.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Properties.Resources.resources
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.GenerateResource.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.csproj.CoreCompileInputs.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplica.65B2B89F.Up2Date
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.exe
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\F_Aplicacao\obj\Debug\F_Aplicacao.Forms.Forms_Exec.frmLancamentoRetiradaParcial.resources

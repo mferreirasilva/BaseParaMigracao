@@ -1,0 +1,12 @@
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\bin\Release\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\bin\Release\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\bin\Release\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\bin\Release\C_Modelo.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\bin\Release\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\bin\Release\C_Modelo.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\bin\Release\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\obj\Release\C_Acesso_a_Dados.csprojAssemblyReference.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\obj\Release\C_Acesso_a_Dados.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\obj\Release\C_Acesso_a_Dados.csproj.CopyComplete
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\obj\Release\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Acesso_a_Dados\obj\Release\C_Acesso_a_Dados.pdb

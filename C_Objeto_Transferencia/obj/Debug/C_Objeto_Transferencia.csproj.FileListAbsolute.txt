@@ -1,0 +1,63 @@
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+C:\Users\Ferreira\Documents\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csprojResolveAssemblyReference.cache
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+Z:\Documentos\Márcio\Visual Studio 2013\Projects\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csprojResolveAssemblyReference.cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csprojAssemblyReference.cache
+C:\Users\marci\Documents\Visual Studio 2013\Projects\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.CoreCompileInputs.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csprojAssemblyReference.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.CoreCompileInputs.cache
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Documentos\Desenvolvimentos\Projects-2013\Forms\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csprojAssemblyReference.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\MF Sistema de Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csprojAssemblyReference.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Source\Repos\mferreirasilva\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll.config
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.AssemblyReference.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto.52AA8AAB.Up2Date
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\source\repos\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll.config
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\C_Objeto_Transferencia.pdb
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.SqlServer.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\bin\Debug\EntityFramework.SqlServer.xml
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.AssemblyReference.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.csproj.CoreCompileInputs.cache
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto.52AA8AAB.Up2Date
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.dll
+D:\Márcio\Repositorio\MF-Sistema-de-Controles\C_Objeto_Transferencia\obj\Debug\C_Objeto_Transferencia.pdb

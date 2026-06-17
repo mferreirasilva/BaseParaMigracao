@@ -1,0 +1,6 @@
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Modelo\bin\Release\C_Modelo.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Modelo\bin\Release\C_Modelo.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Modelo\obj\Release\C_Modelo.csprojAssemblyReference.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Modelo\obj\Release\C_Modelo.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Modelo\obj\Release\C_Modelo.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Modelo\obj\Release\C_Modelo.pdb

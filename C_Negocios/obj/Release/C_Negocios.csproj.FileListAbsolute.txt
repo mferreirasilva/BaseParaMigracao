@@ -1,0 +1,14 @@
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Negocios.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Negocios.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Acesso_a_Dados.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Modelo.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Objeto_Transferencia.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Acesso_a_Dados.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Acesso_a_Dados.dll.config
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Modelo.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\bin\Release\C_Objeto_Transferencia.pdb
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Release\C_Negocios.csprojAssemblyReference.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Release\C_Negocios.csproj.CoreCompileInputs.cache
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Release\C_Negocios.csproj.CopyComplete
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Release\C_Negocios.dll
+C:\Users\MFerreira\Desktop\MF - Sistemas de Controles\C_Negocios\obj\Release\C_Negocios.pdb
